@@ -1,0 +1,6 @@
+# dsh-balance-relay：余额快没时把提醒送进最近活跃的对话
+# 个人路径由 profile 的 cordis.patch.yml 覆盖；这里不写死任何机器路径。
+- insert:
+    - id: balance-relay
+      name: dsh-balance-relay
+      config: {}

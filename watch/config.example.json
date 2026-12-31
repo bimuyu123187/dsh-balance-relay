@@ -1,0 +1,29 @@
+{
+  "stateDir": "",
+  "toast": {
+    "enabled": true,
+    "threshold": 0.5,
+    "cooldownMinutes": 360
+  },
+  "dm": {
+    "enabled": false,
+    "threshold": 2,
+    "cooldownMinutes": 360,
+    "retryMinutes": 5,
+    "tool": "",
+    "cwd": "",
+    "to": "",
+    "toId": "",
+    "textTemplate": "饭卡只剩 ¥{balance} 了，记得充就行。",
+    "timeoutMs": 240000
+  },
+  "credentials": {
+    "file": "",
+    "accountKey": "deepseek-account-platform/default:"
+  },
+  "api": {
+    "url": "https://platform.deepseek.com/api/v0/users/get_user_summary",
+    "timeoutMs": 20000,
+    "clientVersion": "0.4.0-rc.2"
+  }
+}
